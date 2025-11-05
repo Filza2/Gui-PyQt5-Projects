@@ -31,7 +31,7 @@ Extracts public information from Telegram usernames
 **Features:**
 - Multiple tabs for different categories.
 - Proxy support and multi-threaded requests.
-
+- All Proxy Downloader Features
 ---
 
 ##  Requirements
@@ -40,8 +40,3 @@ Extracts public information from Telegram usernames
 
 ---
 
-##55 Usage
-1. Download or clone this repository:
-   ```bash
-   git clone https://github.com/filza2/filza2-tools.git
-   cd filza2-tools
